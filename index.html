@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>B1-1 Portfolio</title>
+</head>
+<body>
+    <header>
+        <nav aria-label="주요 페이지 이동">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section aria-labelledby="hero-title">
+            <p>안녕하세요!</p>
+            <h1 id="hero-title">환경과 사람을 연결하고, 작은 변화를 기획합니다.</h1>
+            <p>
+                프로젝트를 기획하며 문제를 해결하는 과정을 좋아하고,
+                AI와 코딩을 배우며 아이디어를 직접 구현하는 경험을 쌓고 있습니다.
+            </p>
+        </section>
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="Images/Profile.png" alt="정장과 넥타이를 착용하고 정면을 바라보는 프로필 사진" width="180">
+            <p>환경과 기후 문제에 관심을 갖고 관련 활동에 참여하며, 일상에서 시작할 수 있는 변화를 고민해 왔습니다.</p>
+            <p>CampusLoop 프로젝트에서는 PM을 맡아 대학생 대상 환경 행동 실증을 기획하고, 
+                팀원들과 의견을 조율했습니다.</p>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Python: B2-1 콘솔 용돈 기입장 제작</li>
+                <li>HTML: B1-1 포트폴리오 구조 학습 및 수정</li>
+                <li>CSS·JavaScript: 웹 개발 학습 예정</li>
+                <li>Git·GitHub: 기초 버전 관리 경험</li>
+                <li>프로젝트 기획·PM: CampusLoop 프로젝트 경험</li>
+            </ul>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <div id="project-list">
+                <p>제가 만든 프로젝트를 곧 소개하겠습니다.</p>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <form id="contact-form">
+                <div>
+                    <label for="contact-name">이름</label>
+                    <input id="contact-name" type="text">
+                </div>
+                <div>
+                    <label for="contact-email">이메일</label>
+                    <input id="contact-email" type="email">
+                </div>
+                <div>
+                    <label for="contact-message">메시지</label>
+                    <textarea id="contact-message"></textarea>
+                </div>
+                <button type="submit">보내기</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
